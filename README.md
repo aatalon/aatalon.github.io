@@ -8,6 +8,7 @@ I'm a finance student at the University of Ottawa, heading toward fintech.
 
 - `index.html` is the home page (work, school, projects, certificates)
 - `koppel-cup.html` covers my team's first place win at the 2026 Koppel Cup case competition
+- `retro-adventure.html` covers Retro Adventure, a 2D platformer I built in Java
 
 ## Running it
 
