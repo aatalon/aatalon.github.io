@@ -1,151 +1,456 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1C1C1F">
-<title>aatalon</title>
-<meta name="description" content="Aatalon Shanmugathasan, finance student at the University of Ottawa.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">
-<style>
-:root{--bg:#1C1C1F;--ink:#EDEDEF;--muted:#A1A1A8;--line:#36363C;--card:rgba(255,255,255,.012)}
-[aria-expanded=true] .chev{transform:rotate(180deg)}
-html,body{margin:0;background:#1C1C1F;color-scheme:dark}
-*{box-sizing:border-box}
-a{color:inherit;text-decoration:none}
-.lnk:hover{opacity:1 !important;text-decoration:underline;text-underline-offset:4px}
-.card{transition:border-color .15s,background .15s}
-.card:hover{border-color:rgba(160,160,170,.45) !important;background:rgba(255,255,255,.025) !important}
-.gd{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:32px 32px}
-.gl{background-image:linear-gradient(rgba(0,0,0,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.045) 1px,transparent 1px);background-size:32px 32px}
-@media (min-width:1000px){.left{position:sticky;top:0;height:100vh}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Aatalon Shanmugathasan — Computer Engineering</title>
+  <meta name="description" content="Aatalon Shanmugathasan — Computer Engineering student at the University of Ottawa. Creator of Sello.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=8">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    })();
+  </script>
 </head>
 <body>
-<div class="gd" style="min-height: 100vh; background-color: var(--bg); color: var(--ink); font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.5">
-<div style="max-width: 1440px; margin: 0 auto; padding: 0 56px; display: flex; flex-wrap: wrap; gap: 0 64px">
+  <div class="bg-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary">
+      <a href="#" class="brand">aatalon</a>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#education" class="hide-sm">Education</a>
+          <a href="#awards" class="hide-sm">Awards</a>
+        </div>
+        <div class="nav-actions">
+          <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle light or dark theme" title="Toggle theme">
+            <svg id="theme-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+          </button>
+          <button type="button" id="cmd-open" class="cmd-trigger" aria-label="Open command menu">
+            <span>&gt;_</span>
+            <span class="hide-sm">⌘K</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
 
-<section class="left" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 28px; padding: 96px 0 48px">
-<h1 style="margin: 0; font-size: clamp(52px, 6vw, 76px); line-height: 1.05; font-weight: 400; letter-spacing: -0.01em">hey, i'm aatalon<a href="civic.html" aria-label="secret" style="color: inherit; text-decoration: none; cursor: text">.</a></h1>
-<p style="margin: 0; max-width: 540px; font-size: 22px; line-height: 1.45">i study finance at the university of ottawa. i like building financial projects and working in case studys.</p>
-<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 20px">
-<span style="font-size: 20px">find me here:</span>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; color: var(--muted)">
-<a class="lnk" href="https://github.com/aatalon" style="padding: 6px 0; opacity: .9">github</a><span aria-hidden="true" style="opacity: .5">·</span>
-<a class="lnk" href="https://www.linkedin.com/in/aatalon/" style="padding: 6px 0; opacity: .9">linkedin</a><span aria-hidden="true" style="opacity: .5">·</span>
-<a class="lnk" href="mailto:[YOUR EMAIL]" style="padding: 6px 0; opacity: .9">email</a>
-</div>
-</div>
-</section>
+  <div class="container">
+    <main>
+      <section class="hero" aria-label="Introduction">
+        <h1>Aatalon Shanmugathasan</h1>
+        <p class="hero-bio">
+          Computer Engineering student at the <strong>University of Ottawa</strong> building full-stack web apps and mobile software.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">Projects ↓</a>
+          <a href="https://github.com/aatalon" target="_blank" rel="noopener" class="btn-outline">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/aatalon/" target="_blank" rel="noopener" class="btn-outline">LinkedIn ↗</a>
+          <button type="button" id="copy-email" class="btn-outline" data-email="aatalon20@gmail.com">aatalon20@gmail.com</button>
+        </div>
+      </section>
 
-<section style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 56px; padding: 96px 0 120px">
+      <section class="now-strip" aria-label="Currently">
+        <div class="now-item">
+          <span class="now-label">Building</span>
+          <span class="now-val">sello. (mysello.ca)</span>
+        </div>
+        <div class="now-item">
+          <span class="now-label">Studying</span>
+          <span class="now-val">Computer Eng @ uOttawa</span>
+        </div>
+        <div class="now-item">
+          <span class="now-label">Looking for</span>
+          <span class="now-val">Summer 2027 Internships</span>
+        </div>
+      </section>
 
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0 0 4px; font-size: 32px; font-weight: 400">work</h2>
-<div class="card" style="border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden">
-<button type="button" data-t="bb" aria-controls="p-bb" aria-expanded="false" style="width: 100%; display: flex; align-items: center; gap: 16px; padding: 10px 16px; background: transparent; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer">
-<img src="images/logo-bestbuy.png" alt="" style="flex: none; width: 38px; height: 38px; border-radius: 8px; object-fit: cover; display: block">
-<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3">
-<span style="font-size: 19px; font-weight: 500">best buy</span>
-<span style="color: var(--muted)">seasonal sales associate</span>
-</span>
-<span style="color: var(--muted); text-align: right">oct 2026 to now</span>
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chev" aria-hidden="true" style="flex: none; color: var(--muted); transition: transform .2s"><path d="M6 9l6 6 6-6"></path></svg>
-</button>
-<div id="p-bb" hidden>
-<div style="padding: 4px 20px 18px 70px; display: flex; flex-direction: column; gap: 18px; line-height: 1.45">
-<div style="position: relative; display: flex; flex-direction: column; gap: 2px">
-<span style="font-size: 18px; font-weight: 500">seasonal sales associate</span>
-<span style="color: var(--muted); font-size: 16px">seasonal · oct 2026 to present · 3 mos · on site</span>
-<p style="margin: 6px 0 0; font-size: 17px">helping customers find the right tech for their needs during the busy holiday season: answering product questions, comparing options, and recommending accessories and protection plans. keeping the sales floor stocked and organized and processing purchases and returns.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="card" style="border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden">
-<button type="button" data-t="ec" aria-controls="p-ec" aria-expanded="false" style="width: 100%; display: flex; align-items: center; gap: 16px; padding: 10px 16px; background: transparent; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer">
-<img src="images/logo-elections.png" alt="" style="flex: none; width: 38px; height: 38px; border-radius: 8px; object-fit: cover; display: block">
-<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3">
-<span style="font-size: 19px; font-weight: 500">elections canada</span>
-<span style="color: var(--muted)">deputy returning officer</span>
-</span>
-<span style="color: var(--muted); text-align: right">oct 2026</span>
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chev" aria-hidden="true" style="flex: none; color: var(--muted); transition: transform .2s"><path d="M6 9l6 6 6-6"></path></svg>
-</button>
-<div id="p-ec" hidden>
-<div style="padding: 4px 20px 18px 70px; display: flex; flex-direction: column; gap: 18px; line-height: 1.45">
-<div style="position: relative; display: flex; flex-direction: column; gap: 2px">
-<span style="font-size: 18px; font-weight: 500">deputy returning officer</span>
-<span style="color: var(--muted); font-size: 16px">contract full time · oct 2026 · 1 mo · on site</span>
-<p style="margin: 6px 0 0; font-size: 17px">ran a polling station during a federal election, verifying voter identity and eligibility, issuing ballots, and protecting the secrecy of the vote. after polls closed, counted the ballots and recorded the official results following strict elections canada procedures.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
+      <section id="projects" class="section">
+        <h2 class="section-title">Projects</h2>
 
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0 0 4px; font-size: 32px; font-weight: 400">school</h2>
-<div class="card" style="display: flex; align-items: center; gap: 16px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card)">
-<img src="images/logo-uottawa.png" alt="" style="flex: none; width: 38px; height: 38px; border-radius: 8px; object-fit: cover; display: block">
-<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3">
-<span style="font-size: 19px; font-weight: 500">university of ottawa</span>
-<span style="color: var(--muted)">bachelor of commerce, finance</span>
-</span>
-<span style="color: var(--muted); text-align: right">sep 2026 to now</span>
-</div>
-</div>
+        <div class="projects-list">
+          <article class="project-card featured has-banner" data-stack="typescript javascript next.js react tailwind css supabase capacitor sql postgresql html / css git vercel xcode">
+            <a href="sello.html" class="project-banner-wrap" aria-label="Sello project preview">
+              <img src="images/sello-banner.jpg?v=3" alt="Sello world map and travel album preview" class="project-banner">
+            </a>
+            <div class="project-body">
+              <div class="project-header">
+                <h3 class="project-name">
+                  sello<span class="brand-dot">.</span>
+                  <span class="badge-featured">Featured</span>
+                </h3>
+                <span class="row-date">2026 – Present</span>
+              </div>
+              <p class="project-desc">
+                Social travel photo app with an interactive world map, country albums, and a daily geo-guessing game.
+              </p>
+              <div class="project-footer">
+                <div class="tags">
+                  <span class="tag">Next.js</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">Supabase</span>
+                  <span class="tag">Capacitor iOS</span>
+                </div>
+                <div class="project-links">
+                  <a href="sello.html" class="text-link">Case study →</a>
+                  <a href="https://mysello.ca" target="_blank" rel="noopener" class="text-link muted">mysello.ca ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
 
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0 0 4px; font-size: 32px; font-weight: 400">projects</h2>
-<a class="card" href="koppel-cup.html" style="display: flex; align-items: center; gap: 16px; padding: 11px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); line-height: 1.35">
-<span style="flex: 1; min-width: 0; display: flex; flex-direction: column">
-<span style="font-size: 19px; font-weight: 500">koppel cup, 1st place</span>
-<span style="color: var(--muted)">a gen z marketing strategy for escape manor, ottawa</span>
-</span>
-<span aria-hidden="true" style="color: var(--muted)">→</span>
-</a>
-<a class="card" href="retro-adventure.html" style="display: flex; align-items: center; gap: 16px; padding: 11px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); line-height: 1.35">
-<span style="flex: 1; min-width: 0; display: flex; flex-direction: column">
-<span style="font-size: 19px; font-weight: 500">retro adventure</span>
-<span style="color: var(--muted)">a retro inspired side scrolling platformer built with tile based mechanics · java</span>
-</span>
-<span aria-hidden="true" style="color: var(--muted)">→</span>
-</a>
-</div>
+          <article class="project-card has-banner" data-stack="java git">
+            <a href="retro-adventure.html" class="project-banner-wrap" aria-label="Retro Adventure project preview">
+              <img src="images/retro-adventure-banner.jpg" alt="Retro Adventure 2D platformer pixel art preview" class="project-banner">
+            </a>
+            <div class="project-body">
+              <div class="project-header">
+                <h3 class="project-name">Retro Adventure</h3>
+                <span class="row-date">Java · 2D Game</span>
+              </div>
+              <p class="project-desc">
+                2D side-scrolling platformer with tile-based mechanics, character upgrades, and saved progress.
+              </p>
+              <div class="project-footer">
+                <div class="tags">
+                  <span class="tag">Java</span>
+                  <span class="tag">OOP</span>
+                  <span class="tag">2D Tile Engine</span>
+                </div>
+                <div class="project-links">
+                  <a href="retro-adventure.html" class="text-link">Overview →</a>
+                  <a href="https://github.com/aatalon/Retro-Adventure" target="_blank" rel="noopener" class="text-link muted">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0 0 4px; font-size: 32px; font-weight: 400">certificates</h2>
-<div class="card" style="display: flex; align-items: center; gap: 16px; padding: 11px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); line-height: 1.35">
-<span style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 19px; font-weight: 500">aoda accessibility training</span><span style="color: var(--muted)">osg</span></span>
-<span style="color: var(--muted)">jul 2026</span>
-</div>
-<div class="card" style="display: flex; align-items: center; gap: 16px; padding: 11px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); line-height: 1.35">
-<span style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 19px; font-weight: 500">core french certificate</span><span style="color: var(--muted)">ocdsb</span></span>
-<span style="color: var(--muted)">jun 2026</span>
-</div>
-</div>
+      <section id="experience" class="section">
+        <h2 class="section-title">Experience</h2>
 
-</section>
-</div>
-</div>
-<script>
-document.querySelectorAll('[data-t]').forEach(function (b) {
-  b.addEventListener('click', function () {
-    var p = document.getElementById('p-' + b.dataset.t);
-    var open = b.getAttribute('aria-expanded') === 'true';
-    b.setAttribute('aria-expanded', open ? 'false' : 'true');
-    p.hidden = open;
-  });
-});
-// psst: typing "civic" anywhere also opens the secret page
-var typed = '';
-document.addEventListener('keydown', function (e) {
-  if (e.target.closest && e.target.closest('input, textarea')) return;
-  typed = (typed + (e.key || '').toLowerCase()).slice(-5);
-  if (typed === 'civic') location.href = 'civic.html';
-});
-</script>
+        <div class="clean-list">
+          <div class="list-item">
+            <div class="row-top">
+              <img src="images/logo-bestbuy.png" alt="Best Buy" class="row-logo">
+              <span class="row-meta">
+                <span class="row-title">Best Buy</span>
+                <span class="row-sub">Seasonal Sales Associate</span>
+              </span>
+              <span class="row-date">Oct 2026 – Dec 2026</span>
+            </div>
+            <p class="row-summary">Advised customers on consumer hardware, laptops, and peripherals during peak holiday volume, comparing technical specs and managing floor inventory.</p>
+          </div>
+
+          <div class="list-item">
+            <div class="row-top">
+              <img src="images/logo-elections.png" alt="Elections Canada" class="row-logo">
+              <span class="row-meta">
+                <span class="row-title">Elections Canada</span>
+                <span class="row-sub">Deputy Returning Officer</span>
+              </span>
+              <span class="row-date">Oct 2026</span>
+            </div>
+            <p class="row-summary">Operated a federal polling station, verified voter eligibility, issued ballots, and executed post-close vote counting and official result reconciliation.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <h2 class="section-title">Education</h2>
+
+        <div class="clean-list">
+          <div class="list-item">
+            <div class="row-top">
+              <img src="images/logo-uottawa.png" alt="University of Ottawa" class="row-logo">
+              <span class="row-meta">
+                <span class="row-title">University of Ottawa</span>
+                <span class="row-sub">BASc, Computer Engineering</span>
+              </span>
+              <span class="row-date">Sep 2026 – Present</span>
+            </div>
+          </div>
+
+          <div class="list-item">
+            <div class="row-top">
+              <span class="row-badge" aria-hidden="true">LDH</span>
+              <span class="row-meta">
+                <span class="row-title">Longfields-Davidson Heights Secondary School</span>
+                <span class="row-sub">Ontario Secondary School Diploma (Grades 9–12)</span>
+              </span>
+              <span class="row-date">Sep 2022 – Jun 2026</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="stack-header">
+          <h2 class="section-title">Stack</h2>
+          <span id="stack-hint" class="stack-hint">click a tag to highlight projects</span>
+        </div>
+
+        <div class="skills-list">
+          <div class="skill-row">
+            <span class="skill-label">Languages</span>
+            <div class="tags">
+              <button type="button" class="tag tag-btn" data-filter="typescript">TypeScript</button>
+              <button type="button" class="tag tag-btn" data-filter="python">Python</button>
+              <button type="button" class="tag tag-btn" data-filter="java">Java</button>
+              <button type="button" class="tag tag-btn" data-filter="luau">Luau</button>
+              <button type="button" class="tag tag-btn" data-filter="javascript">JavaScript</button>
+              <button type="button" class="tag tag-btn" data-filter="sql">SQL</button>
+              <button type="button" class="tag tag-btn" data-filter="html / css">HTML / CSS</button>
+            </div>
+          </div>
+          <div class="skill-row">
+            <span class="skill-label">Frameworks</span>
+            <div class="tags">
+              <button type="button" class="tag tag-btn" data-filter="next.js">Next.js</button>
+              <button type="button" class="tag tag-btn" data-filter="react">React</button>
+              <button type="button" class="tag tag-btn" data-filter="tailwind css">Tailwind CSS</button>
+              <button type="button" class="tag tag-btn" data-filter="supabase">Supabase</button>
+              <button type="button" class="tag tag-btn" data-filter="capacitor">Capacitor</button>
+            </div>
+          </div>
+          <div class="skill-row">
+            <span class="skill-label">Tools</span>
+            <div class="tags">
+              <button type="button" class="tag tag-btn" data-filter="git">Git</button>
+              <button type="button" class="tag tag-btn" data-filter="xcode">Xcode</button>
+              <button type="button" class="tag tag-btn" data-filter="vercel">Vercel</button>
+              <button type="button" class="tag tag-btn" data-filter="postgresql">PostgreSQL</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="awards" class="section">
+        <h2 class="section-title">Awards &amp; Certificates</h2>
+
+        <div class="clean-list">
+          <a href="koppel-cup.html" class="list-item">
+            <div class="row-top">
+              <span class="row-meta">
+                <span class="row-title">Koppel Cup — 1st Place ($1,500)</span>
+                <span class="row-sub">Telfer School of Management · Gen Z strategy for Escape Manor</span>
+              </span>
+              <span class="row-date">Dec 2026 →</span>
+            </div>
+          </a>
+          <div class="list-item">
+            <div class="row-top">
+              <span class="row-meta">
+                <span class="row-title">AODA Accessibility Training</span>
+                <span class="row-sub">OSG</span>
+              </span>
+              <span class="row-date">Jul 2026</span>
+            </div>
+          </div>
+          <div class="list-item">
+            <div class="row-top">
+              <span class="row-meta">
+                <span class="row-title">Core French Certificate</span>
+                <span class="row-sub">OCDSB</span>
+              </span>
+              <span class="row-date">Jun 2026</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Aatalon Shanmugathasan</span>
+      <div class="footer-links">
+        <a href="https://github.com/aatalon" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/aatalon/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:aatalon20@gmail.com">Email</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Command Palette -->
+  <div id="cmd-backdrop" class="cmd-backdrop" hidden>
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Command menu">
+      <div class="cmd-input-wrap">
+        <span class="cmd-prompt">&gt;_</span>
+        <input id="cmd-input" class="cmd-input" type="text" placeholder="Type a command or jump to..." autocomplete="off">
+      </div>
+      <ul id="cmd-list" class="cmd-list"></ul>
+    </div>
+  </div>
+
+  <script>
+    // Dark / Light blueprint theme toggle
+    var themeBtn = document.getElementById('theme-toggle');
+    var themeIcon = document.getElementById('theme-icon');
+    var sunSvg = '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>';
+    var moonSvg = '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>';
+    function syncThemeIcon() {
+      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+      if (themeIcon) themeIcon.innerHTML = isLight ? moonSvg : sunSvg;
+    }
+    syncThemeIcon();
+    if (themeBtn) {
+      themeBtn.addEventListener('click', function () {
+        var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        if (isLight) {
+          document.documentElement.removeAttribute('data-theme');
+          localStorage.setItem('theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+          localStorage.setItem('theme', 'light');
+        }
+        syncThemeIcon();
+      });
+    }
+
+    // Cursor border spotlight on project cards
+    if (window.matchMedia('(pointer: fine)').matches) {
+      document.querySelectorAll('.project-card').forEach(function (card) {
+        card.addEventListener('pointermove', function (e) {
+          var rect = card.getBoundingClientRect();
+          card.style.setProperty('--cx', (e.clientX - rect.left) + 'px');
+          card.style.setProperty('--cy', (e.clientY - rect.top) + 'px');
+        });
+      });
+    }
+
+    // Interactive stack-to-project highlight
+    var activeFilter = null;
+    var stackHint = document.getElementById('stack-hint');
+    var projectCards = document.querySelectorAll('.project-card[data-stack]');
+    var filterBtns = document.querySelectorAll('.tag-btn[data-filter]');
+
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var tech = btn.dataset.filter;
+        activeFilter = activeFilter === tech ? null : tech;
+
+        filterBtns.forEach(function (b) {
+          b.classList.toggle('active', b.dataset.filter === activeFilter);
+        });
+
+        var matchCount = 0;
+        projectCards.forEach(function (card) {
+          if (!activeFilter) {
+            card.classList.remove('dimmed', 'matched');
+            return;
+          }
+          var tokens = card.dataset.stack.split(' ');
+          var isMatch = card.dataset.stack.indexOf(activeFilter) !== -1;
+          card.classList.toggle('matched', isMatch);
+          card.classList.toggle('dimmed', !isMatch);
+          if (isMatch) matchCount++;
+        });
+
+        if (!activeFilter) {
+          stackHint.textContent = 'click a tag to highlight projects';
+        } else if (matchCount === 0) {
+          stackHint.textContent = btn.textContent + ' · used in coursework & side scripts (click to clear)';
+        } else {
+          stackHint.textContent = 'highlighting ' + btn.textContent + ' (click to clear)';
+        }
+      });
+    });
+
+    // Copy email button
+    var copyBtn = document.getElementById('copy-email');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        var email = copyBtn.dataset.email;
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(email).then(function () {
+            copyBtn.textContent = 'Copied!';
+            setTimeout(function () { copyBtn.textContent = email; }, 1600);
+          });
+        } else {
+          location.href = 'mailto:' + email;
+        }
+      });
+    }
+
+    // Command palette (Cmd+K / Ctrl+K / /)
+    var backdrop = document.getElementById('cmd-backdrop');
+    var cmdInput = document.getElementById('cmd-input');
+    var cmdList = document.getElementById('cmd-list');
+    var commands = [
+      { label: 'Jump to Projects', hint: '#projects', run: function () { location.hash = '#projects'; } },
+      { label: 'Jump to Experience', hint: '#experience', run: function () { location.hash = '#experience'; } },
+      { label: 'Jump to Education', hint: '#education', run: function () { location.hash = '#education'; } },
+      { label: 'Jump to Stack', hint: '#skills', run: function () { location.hash = '#skills'; } },
+      { label: 'Open Sello Case Study', hint: 'sello.html', run: function () { location.href = 'sello.html'; } },
+      { label: 'Visit mysello.ca', hint: 'external', run: function () { window.open('https://mysello.ca', '_blank'); } },
+      { label: 'Open GitHub', hint: 'aatalon', run: function () { window.open('https://github.com/aatalon', '_blank'); } },
+      { label: 'Copy Email', hint: 'aatalon20@gmail.com', run: function () { if (copyBtn) copyBtn.click(); } }
+    ];
+
+    function renderCmds(filter) {
+      var q = (filter || '').toLowerCase();
+      var matches = commands.filter(function (c) {
+        return c.label.toLowerCase().includes(q) || c.hint.toLowerCase().includes(q);
+      });
+      cmdList.innerHTML = '';
+      matches.forEach(function (c, i) {
+        var li = document.createElement('li');
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'cmd-item' + (i === 0 ? ' active' : '');
+        btn.innerHTML = '<span>' + c.label + '</span><span class="cmd-item-hint">' + c.hint + '</span>';
+        btn.addEventListener('click', function () {
+          closeCmd();
+          c.run();
+        });
+        li.appendChild(btn);
+        cmdList.appendChild(li);
+      });
+    }
+
+    function openCmd() {
+      backdrop.hidden = false;
+      cmdInput.value = '';
+      renderCmds('');
+      cmdInput.focus();
+    }
+
+    function closeCmd() {
+      backdrop.hidden = true;
+    }
+
+    document.getElementById('cmd-open').addEventListener('click', openCmd);
+    backdrop.addEventListener('click', function (e) {
+      if (e.target === backdrop) closeCmd();
+    });
+    cmdInput.addEventListener('input', function () {
+      renderCmds(cmdInput.value);
+    });
+    cmdInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeCmd();
+      if (e.key === 'Enter') {
+        var first = cmdList.querySelector('.cmd-item');
+        if (first) first.click();
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        backdrop.hidden ? openCmd() : closeCmd();
+      } else if (e.key === '/' && backdrop.hidden && !e.target.closest('input, textarea')) {
+        e.preventDefault();
+        openCmd();
+      } else if (e.key === 'Escape' && !backdrop.hidden) {
+        closeCmd();
+      }
+    });
+  </script>
 </body>
 </html>

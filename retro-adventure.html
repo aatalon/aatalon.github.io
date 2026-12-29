@@ -1,71 +1,82 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1C1C1F">
-<title>Retro Adventure | Aatalon</title>
-<meta name="description" content="Aatalon Shanmugathasan, finance student at the University of Ottawa.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#1C1C1F;--ink:#EDEDEF;--muted:#A1A1A8;--line:#36363C;--card:rgba(255,255,255,.012)}
-[aria-expanded=true] .chev{transform:rotate(180deg)}
-html,body{margin:0;background:#1C1C1F;color-scheme:dark}
-*{box-sizing:border-box}
-a{color:inherit}
-.gd{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:32px 32px}
-.btn:hover{border-color:#6A6A72 !important}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Retro Adventure | Aatalon Shanmugathasan</title>
+  <meta name="description" content="Retro Adventure — A 2D side-scrolling platformer built in Java with tile-based mechanics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=8">
+  <script>
+    if (localStorage.getItem('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light');
+  </script>
 </head>
 <body>
-<div class="gd" style="min-height: 100vh; background-color: #1C1C1F; color: #EDEDEF; font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.6">
-<article style="max-width: 720px; margin: 0 auto; padding: 64px 28px 120px; display: flex; flex-direction: column; gap: 28px">
+  <div class="bg-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary">
+      <a href="index.html" class="brand">aatalon</a>
+      <div class="nav-links">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#education">Education</a>
+        <a href="index.html#skills" class="hide-sm">Skills</a>
+      </div>
+    </nav>
+  </header>
 
-<a href="index.html" style="align-self: flex-start; padding: 10px 0; color: #A1A1A8; text-decoration: none">← back</a>
+  <article class="article">
+    <a href="index.html#projects" class="back-link">← back to projects</a>
 
-<header style="display: flex; flex-direction: column; gap: 12px">
-<span style="color: #A1A1A8">game · java · 2d platformer</span>
-<h1 style="margin: 0; font-size: clamp(40px, 5vw, 56px); line-height: 1.1; font-weight: 400">retro adventure</h1>
-<p style="margin: 0; font-size: 22px; line-height: 1.45">a retro inspired side scrolling platformer built with tile based mechanics.</p>
-</header>
+    <header class="article-header">
+      <span class="article-kicker">game · java · 2d platformer</span>
+      <h1>Retro Adventure</h1>
+      <p class="article-lead">A retro-inspired side-scrolling platformer built in Java with tile-based level mechanics, character upgrades, and persistent player progress.</p>
+    </header>
 
-<iframe src="https://www.youtube-nocookie.com/embed/9wGekC8UZN4" title="Retro Adventure gameplay demo" style="width: 100%; aspect-ratio: 16 / 9; border: 1px solid #36363C; border-radius: 14px" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <iframe src="https://www.youtube-nocookie.com/embed/9wGekC8UZN4" title="Retro Adventure gameplay demo" class="media-frame" style="aspect-ratio: 16 / 9" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px">
-<div style="padding: 12px 16px; border: 1px solid #36363C; border-radius: 12px; display: flex; flex-direction: column; line-height: 1.3"><span style="color: #A1A1A8; font-size: 16px">language</span><span style="font-size: 20px">java</span></div>
-<div style="padding: 12px 16px; border: 1px solid #36363C; border-radius: 12px; display: flex; flex-direction: column; line-height: 1.3"><span style="color: #A1A1A8; font-size: 16px">genre</span><span style="font-size: 20px">2d platformer</span></div>
-<div style="padding: 12px 16px; border: 1px solid #36363C; border-radius: 12px; display: flex; flex-direction: column; line-height: 1.3"><span style="color: #A1A1A8; font-size: 16px">controls</span><span style="font-size: 20px">wasd / arrows</span></div>
-</div>
+    <div class="specs-grid">
+      <div class="spec-box">
+        <span class="spec-label">Language</span>
+        <span class="spec-val">Java</span>
+      </div>
+      <div class="spec-box">
+        <span class="spec-label">Genre</span>
+        <span class="spec-val">2D Platformer</span>
+      </div>
+      <div class="spec-box">
+        <span class="spec-label">Controls</span>
+        <span class="spec-val">WASD / Arrows</span>
+      </div>
+    </div>
 
-<section style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 28px; font-weight: 400">about the game</h2>
-<p style="margin: 0; color: #C8C8CE">retro adventure is a side scrolling 2d platformer inspired by the foundational mechanics of super mario bros. players guide a character sprite through multiple themed levels using wasd or the arrow keys.</p>
-</section>
+    <section class="article-section">
+      <h2>About the Game</h2>
+      <p>Retro Adventure is a side-scrolling 2D platformer inspired by classic Super Mario Bros. mechanics. Players navigate a character sprite across multiple themed levels using WASD or arrow-key controls.</p>
+    </section>
 
-<section style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 28px; font-weight: 400">how it works</h2>
-<ol style="margin: 0; padding-left: 24px; color: #C8C8CE; display: flex; flex-direction: column; gap: 6px">
-<li><strong style="color: #EDEDEF; font-weight: 500">explore the levels</strong>: move through each themed level, built on tile based mechanics.</li>
-<li><strong style="color: #EDEDEF; font-weight: 500">collect coins</strong>: earn points by colliding with coins along the way.</li>
-<li><strong style="color: #EDEDEF; font-weight: 500">unlock characters</strong>: spend points on new character sprites with upgraded physical abilities.</li>
-<li><strong style="color: #EDEDEF; font-weight: 500">save your progress</strong>: points are saved under a username so you can come back later.</li>
-</ol>
-</section>
+    <section class="article-section">
+      <h2>How It Works</h2>
+      <ol>
+        <li><strong>Explore the levels:</strong> Traverse themed stages built on a custom tile-based collision and rendering system.</li>
+        <li><strong>Collect coins:</strong> Earn points by colliding with coins placed throughout each level.</li>
+        <li><strong>Unlock characters:</strong> Spend earned points on new character sprites with upgraded movement and jump physics.</li>
+        <li><strong>Save your progress:</strong> Scores and unlocks persist under a username so players can resume later.</li>
+      </ol>
+    </section>
 
-<section style="display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-size: 28px; font-weight: 400">links</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 10px">
-<a class="btn" href="https://github.com/aatalon/Retro-Adventure" style="padding: 10px 18px; border: 1px solid #36363C; border-radius: 10px; text-decoration: none">source code ↗</a>
-<a class="btn" href="https://www.youtube.com/watch?v=9wGekC8UZN4" style="padding: 10px 18px; border: 1px solid #36363C; border-radius: 10px; text-decoration: none">demo video ↗</a>
-<a class="btn" href="https://github.com/user-attachments/files/28578935/User.Guide.Retro.Adventure.1.pdf" style="padding: 10px 18px; border: 1px solid #36363C; border-radius: 10px; text-decoration: none">user guide (pdf) ↗</a>
-</div>
-</section>
-
-<a href="index.html" style="align-self: flex-start; margin-top: 16px; padding: 10px 0; color: #A1A1A8; text-decoration: none">← back to home</a>
-
-</article>
-</div>
-
+    <section class="article-section">
+      <h2>Links</h2>
+      <div class="hero-actions">
+        <a href="https://github.com/aatalon/Retro-Adventure" target="_blank" rel="noopener" class="btn-primary">Source code ↗</a>
+        <a href="https://www.youtube.com/watch?v=9wGekC8UZN4" target="_blank" rel="noopener" class="btn-outline">Demo video ↗</a>
+        <a href="https://github.com/user-attachments/files/28578935/User.Guide.Retro.Adventure.1.pdf" target="_blank" rel="noopener" class="btn-outline">User guide (PDF) ↗</a>
+      </div>
+    </section>
+  </article>
 </body>
 </html>
